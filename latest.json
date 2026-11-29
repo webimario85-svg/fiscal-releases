@@ -1,9 +1,9 @@
 {
     "package":  "com.alta.fiscalapps",
-    "versionCode":  6,
-    "versionName":  "1.3.1",
-    "commit":  "a9bf3ed43ea8a0241c25d02a72c64b110f1c5af0",
-    "url":  "https://raw.githubusercontent.com/webimario85-svg/fiscal-releases/main/FiscalApps-6.apk",
-    "sha256":  "41e75334a9334388d0296c568b74ecbd4ac694586836a7b6d34fb72f4da8f7a5",
-    "bytes":  25049
+    "versionCode":  7,
+    "versionName":  "1.4",
+    "commit":  "dd7b7ae64b439c2dff58a662d2d054090ca7b327",
+    "url":  "https://raw.githubusercontent.com/webimario85-svg/fiscal-releases/main/FiscalApps-7.apk",
+    "sha256":  "2ee9742e985d444caf767fa266944c01c7742d4afb4eb503e0f6dfa40091b297",
+    "bytes":  29144
 }
